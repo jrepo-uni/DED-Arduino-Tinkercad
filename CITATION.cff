@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "Si usa este material, cítelo como se indica."
+title: "DED · Ejemplos Arduino para Tinkercad"
+authors:
+  - family-names: "Mora Cuevas"
+    given-names: "Jonathan"
+    affiliation: "Universidad Rey Juan Carlos"
+date-released: 2026-12-19
+license: CC-BY-SA-4.0
+abstract: "Programas de Arduino para Tinkercad Circuits de la asignatura Diseño de Equipamiento y Dispositivos (Grado en Diseño Integral y Gestión de la Imagen, URJC)."
+keywords: [Arduino, Tinkercad, microcontroladores, material docente]
